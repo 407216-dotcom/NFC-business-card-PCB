@@ -29,6 +29,24 @@ The following components are used in my NFC business card PCB:
 | R1 | Resistor | 47 Ω | 1 |
 | C1 | Capacitor | 220 nF | 1 |
 
+## Manufacturing Cost
+
+The estimated manufacturing cost from JLCPCB is **$42.53**.
+
+| Description | Cost |
+|---|---:|
+| Setup Fee | $25.75 |
+| Stencil | $8.27 |
+| Panel | $0.00 |
+| Large Size Fee | $0.00 |
+| Components (4 items) | $1.58 |
+| Feeders Loading Fee | $6.20 |
+| SMT Assembly | $0.23 |
+| Packaging Fee | $0.50 |
+| **Total** | **$42.53** |
+
+*These are the estimated costs shown by JLCPCB during the quotation process. No order was placed.*
+
 ## Design Screenshots
 
 <img width="525" height="456" alt="schematic" src="https://github.com/user-attachments/assets/9b07bad7-3168-41af-b928-b8e2fccf1900" />
