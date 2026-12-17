@@ -61,3 +61,27 @@ The estimated manufacturing cost from JLCPCB is **$42.53**.
 Since this was my first PCB project, I got to explore how electronic circuits are designed and how components are connected on a physical board. I also learned about NFC technology, PCB routing, schematic design, and preparing files for manufacturing.
 
 Overall, this project was a fun introduction to electronics and PCB designing, and I'm excited to see my design become a real, working business card :P
+
+
+## NFC Card Initialization
+
+Once the PCB arrives, the NFC chip needs to be initialized before it can be written to using a phone.
+
+1. Install an NFC app that supports custom NFC commands:
+   - NFC Tools for iOS
+   - NFC Tools for Android
+
+2. Use the app's Advanced NFC feature to send the following commands:
+
+   ```text
+   A2:03:E1:10:6D:00
+   A2:04:03:04:D8:00
+   A2:05:00:00:FE:00
+   ```
+
+3. This formats the NFC chip and prepares it to be written to.
+
+For more information, refer to the [NTAG I2C Eval Board guide](https://github.com/Hugoyhu/NTAG-I2C-Eval-Board).
+
+## Thankyouu
+I love you advent
