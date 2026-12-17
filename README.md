@@ -29,20 +29,6 @@ The following components are used in my NFC business card PCB:
 | R1 | Resistor | 47 Ω | 1 |
 | C1 | Capacitor | 220 nF | 1 |
 
-### Manufacturing Cost
-
-| Detail | Cost |
-|---|---|
-| PCB Manufacturer | JLCPCB |
-| PCB Manufacturing | [Add JLCPCB quotation] |
-| Components | [Add component cost] |
-| Shipping | [Add shipping cost] |
-| **Total Estimated Cost** | **[Add total]** |
-
-*Note: The final price depends on the PCB specifications, order quantity, component availability and shipping charges. The actual manufacturing cost will be updated after checking the JLCPCB quotation.*
-
-*Prices may vary depending on the manufacturing specifications, quantity, components, and shipping.*
-
 ## Design Screenshots
 
 <img width="525" height="456" alt="schematic" src="https://github.com/user-attachments/assets/9b07bad7-3168-41af-b928-b8e2fccf1900" />
