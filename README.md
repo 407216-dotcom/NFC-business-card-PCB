@@ -17,17 +17,29 @@ NFC allows two nearby devices to communicate wirelessly over a short distance.
 When an NFC-enabled phone is placed near the business card, its electromagnetic field powers the NFC chip through the PCB's copper antenna. The chip then sends the programmed information back to the phone using the same antenna.
 
 The information can include links, contact details, social media profiles, or other useful information.
-
 ## Bill of Materials (BOM)
 
-| Item | Details |
+The following components are used in my NFC business card PCB:
+
+| Reference | Component | Value / Part Number | Quantity |
+|---|---|---|---|
+| U1 | NFC Chip | NT3H2111W0FHKH | 1 |
+| AE1 | NFC Antenna | 25 × 48 mm | 1 |
+| D1 | LED | LED | 1 |
+| R1 | Resistor | 47 Ω | 1 |
+| C1 | Capacitor | 220 nF | 1 |
+
+### Manufacturing Cost
+
+| Detail | Cost |
 |---|---|
 | PCB Manufacturer | JLCPCB |
-| Project Type | NFC PCB Business Card |
-| NFC Chip | [Add component details] |
-| Antenna | Copper PCB antenna |
-| Manufacturing Cost | [Add JLCPCB quotation] |
-| Total Estimated Cost | [Add final cost] |
+| PCB Manufacturing | [Add JLCPCB quotation] |
+| Components | [Add component cost] |
+| Shipping | [Add shipping cost] |
+| **Total Estimated Cost** | **[Add total]** |
+
+*Note: The final price depends on the PCB specifications, order quantity, component availability and shipping charges. The actual manufacturing cost will be updated after checking the JLCPCB quotation.*
 
 *Prices may vary depending on the manufacturing specifications, quantity, components, and shipping.*
 
