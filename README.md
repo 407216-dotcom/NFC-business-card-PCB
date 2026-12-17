@@ -45,8 +45,6 @@ The estimated manufacturing cost from JLCPCB is **$42.53**.
 | Packaging Fee | $0.50 |
 | **Total** | **$42.53** |
 
-*These are the estimated costs shown by JLCPCB during the quotation process. No order was placed.*
-
 ## Design Screenshots
 
 <img width="525" height="456" alt="schematic" src="https://github.com/user-attachments/assets/9b07bad7-3168-41af-b928-b8e2fccf1900" />
