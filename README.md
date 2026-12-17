@@ -44,4 +44,4 @@ The following components are used in my NFC business card PCB:
 
 Since this was my first PCB project, I got to explore how electronic circuits are designed and how components are connected on a physical board. I also learned about NFC technology, PCB routing, schematic design, and preparing files for manufacturing.
 
-Overall, this project was a fun introduction to electronics and PCB designing, and I'm excited to see my design become a real, working business card!
+Overall, this project was a fun introduction to electronics and PCB designing, and I'm excited to see my design become a real, working business card :P
