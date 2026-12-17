@@ -42,14 +42,6 @@ The information can include links, contact details, social media profiles, or ot
 <img width="682" height="495" alt="Screenshot 2026-12-17 183222" src="https://github.com/user-attachments/assets/da6b4148-89e5-4f25-8b96-a62523582053" />
 
 
-## Repository Contents
-
-- `bom.csv` – Exported Bill of Materials.
-- Gerber files – Manufacturing files for JLCPCB.
-- Schematic files – Circuit diagram.
-- PCB files – Board layout and design.
-- Screenshots – Schematic, PCB layout, and 3D preview.
-
 ## What I Learned
 
 Since this was my first PCB project, I got to explore how electronic circuits are designed and how components are connected on a physical board. I also learned about NFC technology, PCB routing, schematic design, and preparing files for manufacturing.
