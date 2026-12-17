@@ -34,17 +34,18 @@ The information can include links, contact details, social media profiles, or ot
 ## Design Screenshots
 
 ### 1. Schematic
-![Schematic](<img width="735" height="502" alt="Screenshot 2026-12-17 183159" src="https://github.com/user-attachments/assets/5a8e0eb5-2075-48de-b1d3-83e34e2d25b6" />
-<img width="525" height="456" alt="Screenshot 2026-12-17 183114" src="https://github.com/user-attachments/assets/badfcbbe-91ae-4f5f-8d49-1bdb8749c3c8" />
-)
 
-### 2. PCB Layout
-![PCB Layout](![Uploading Screenshot 2026-12-17 183159.png…]()
-)
+![NFC Business Card Schematic](schematic.webp)
 
-### 3. 3D PCB Preview
-![3D PCB Preview](<img width="629" height="417" alt="Screenshot 2026-12-17 183214" src="https://github.com/user-attachments/assets/9b745569-8fd8-4fea-a832-dec165dd0f98" />
-)
+
+### 1. Pcb Layout
+
+![NFC Business Card Schematic](pcblayout.webp)
+
+
+### 1. 3D Pcb
+
+![NFC Business Card Schematic](3Dpcb.webp)
 
 
 ## Repository Contents
